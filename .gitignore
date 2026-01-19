@@ -34,3 +34,5 @@ screenshots/
 # Testing
 MANUAL_TEST.md
 TEST_PLAN.md
+
+**/dist
